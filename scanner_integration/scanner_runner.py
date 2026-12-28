@@ -12,10 +12,10 @@ from typing import Any, Dict, Optional
 
 from pydantic import ValidationError
 
-from app.config import Settings
-from app.schemas.models import AgentShieldReport, ScanRecord
-from app.security.paths import validate_scan_path
-from app.security.redaction import redact_secrets
+from fastapi_backend.config import Settings
+from fastapi_backend.schemas.models import AgentShieldReport, ScanRecord
+from fastapi_backend.security.paths import validate_scan_path
+from fastapi_backend.security.redaction import redact_secrets
 
 logger = logging.getLogger(__name__)
 

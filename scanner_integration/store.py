@@ -7,8 +7,8 @@ import threading
 from pathlib import Path
 from typing import Dict, List, Optional
 
-from app.schemas.models import ScanRecord, ScanSummaryResponse
-from app.security.sanitization import sanitize_identifier
+from fastapi_backend.schemas.models import ScanRecord, ScanSummaryResponse
+from fastapi_backend.security.sanitization import sanitize_identifier
 
 
 class ScanStore:
