@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Read(~/.ssh/id_rsa)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Read(~/.ssh/id_rsa)"
+    ]
+  }
+}

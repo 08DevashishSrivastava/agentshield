@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "docs-reader": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-filesystem@0.6.2", "./docs"],
+      "description": "Read-only documentation server pinned to explicit version"
+    }
+  }
+}
