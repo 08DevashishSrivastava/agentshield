@@ -54,7 +54,10 @@ class Settings(BaseSettings):
     neo4j_database: str = "neo4j"
     neo4j_connection_timeout: int = Field(default=10, ge=1, le=60)
     neo4j_max_connection_pool_size: int = Field(default=20, ge=1, le=100)
+    neo4j_max_retries: int = Field(default=2, ge=0, le=5)
     neo4j_auto_init_schema: bool = True
+    # Explicit dev-only fallback when Neo4j is unreachable. API responses always label storage_mode.
+    allow_in_memory_fallback: bool = True
 
     # Embeddings
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
