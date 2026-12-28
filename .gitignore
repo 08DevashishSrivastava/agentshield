@@ -9,3 +9,8 @@ node_modules/
 !.env.example
 ai-backend/data/
 ai-backend/evaluation/benchmark_results.json
+fastapi_backend/data/
+evaluation/benchmark_results.json
+*.log
+*.pem
+*.key
