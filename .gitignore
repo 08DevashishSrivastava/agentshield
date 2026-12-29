@@ -14,3 +14,5 @@ evaluation/benchmark_results.json
 *.log
 *.pem
 *.key
+frontend/dist/
+*.tsbuildinfo
