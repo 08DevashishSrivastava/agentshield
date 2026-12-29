@@ -21,7 +21,13 @@ export function DocumentationPage({ mode = "documentation" }: { mode?: "features
         <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest mb-2">
           {mode === "features" ? "Feature Reference" : "Technical Documentation"}
         </div>
-        <h1 className="font-display text-4xl font-bold mb-2">
+        <h1
+          className={`font-display text-4xl font-bold mb-2 bg-clip-text text-transparent bg-gradient-to-r ${
+            mode === "features"
+              ? "from-pink-400 via-amber-300 to-violet-400"
+              : "from-indigo-300 via-sky-300 to-violet-300"
+          }`}
+        >
           {mode === "features" ? "Module Capabilities & Guides" : "AgentShield GraphRAG Docs"}
         </h1>
         <p className="text-slate-400 text-sm">

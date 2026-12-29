@@ -28,7 +28,7 @@ export function ArchitecturePage() {
         <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest mb-2">
           Interactive Pipeline
         </div>
-        <h1 className="font-display text-4xl font-bold mb-3">
+        <h1 className="font-display text-4xl font-bold mb-3 bg-gradient-to-r from-blue-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
           System Architecture
         </h1>
         <p className="text-slate-400 max-w-2xl">

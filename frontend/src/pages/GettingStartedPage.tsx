@@ -54,7 +54,7 @@ export function GettingStartedPage() {
           <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest mb-2">
             Installation Guide
           </div>
-          <h1 className="font-display text-4xl font-bold mb-2">Getting Started</h1>
+          <h1 className="font-display text-4xl font-bold mb-2 bg-gradient-to-r from-emerald-300 via-teal-300 to-lime-300 bg-clip-text text-transparent">Getting Started</h1>
           <p className="text-slate-400 text-sm">
             Exact copy-pasteable commands for Windows PowerShell and Linux/macOS shells.
           </p>

@@ -121,7 +121,7 @@ export function KnowledgeGraphPage({
       <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
         <div>
           <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest">Interactive WebGL Graph</div>
-          <h1 className="font-display text-3xl font-bold">3D Knowledge Graph Explorer</h1>
+          <h1 className="font-display text-3xl font-bold bg-gradient-to-r from-cyan-300 via-fuchsia-400 to-indigo-400 bg-clip-text text-transparent">3D Knowledge Graph Explorer</h1>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <div className="relative">

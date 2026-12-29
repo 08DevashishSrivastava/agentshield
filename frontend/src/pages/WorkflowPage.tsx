@@ -94,7 +94,7 @@ export function WorkflowPage({
         <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest mb-2">
           End-to-End Orchestration
         </div>
-        <h1 className="font-display text-4xl font-bold mb-2">Security Analysis Workflow</h1>
+        <h1 className="font-display text-4xl font-bold mb-2 bg-gradient-to-r from-rose-400 via-orange-400 to-amber-300 bg-clip-text text-transparent">Security Analysis Workflow</h1>
         <p className="text-slate-400 text-sm">
           Runs all 7 real backend stages sequentially and automatically shares the generated <code className="font-mono text-cyan-300">scan_id</code> across Dashboard, Knowledge Graph, and GraphRAG Assistant.
         </p>

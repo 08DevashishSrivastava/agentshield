@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Github, Menu, Moon, Shield, Sun, X } from "lucide-react";
+import { PAGE_THEMES } from "../scenes/PageBackdrop3D";
 import type { PageId } from "../types/api";
 
 interface NavItem {
@@ -52,14 +53,24 @@ export function Navbar({ active, onNavigate, dark, onToggleTheme, online }: Navb
         <nav className="hidden xl:flex items-center gap-1">
           {NAV_ITEMS.map((item) => {
             const isActive = active === item.id;
+            const th = PAGE_THEMES[item.id] || PAGE_THEMES.home;
             return (
               <button
                 key={item.id}
                 onClick={() => onNavigate(item.id)}
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
+                style={
                   isActive
-                    ? "bg-violet-600/25 text-white border border-violet-500/40 shadow-glow"
-                    : "text-slate-300 hover:text-white hover:bg-slate-800/60"
+                    ? {
+                        borderColor: `${th.primary}90`,
+                        boxShadow: `0 0 18px ${th.primary}45`,
+                        background: `linear-gradient(120deg, ${th.primary}38, ${th.secondary}28)`,
+                      }
+                    : undefined
+                }
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all border ${
+                  isActive
+                    ? "text-white"
+                    : "border-transparent text-slate-300 hover:text-white hover:bg-slate-800/60"
                 }`}
               >
                 {item.label}

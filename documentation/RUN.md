@@ -111,6 +111,17 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 - **Health check:** http://localhost:8000/health
 - **Readiness check:** http://localhost:8000/ready
 
+### Start the 3D Animated React Frontend
+
+```powershell
+cd frontend
+npm install
+Copy-Item .env.example .env
+npm run dev
+```
+
+- **Frontend UI:** http://127.0.0.1:5173
+
 ---
 
 ## 7. One-Command Demo

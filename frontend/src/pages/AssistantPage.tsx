@@ -52,7 +52,7 @@ export function AssistantPage({
         <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest mb-2">
           Evidence-Grounded AI
         </div>
-        <h1 className="font-display text-4xl font-bold mb-2">GraphRAG Assistant</h1>
+        <h1 className="font-display text-4xl font-bold mb-2 bg-gradient-to-r from-fuchsia-400 via-purple-300 to-cyan-300 bg-clip-text text-transparent">GraphRAG Assistant</h1>
         <p className="text-slate-400 text-sm">
           Ask natural-language security questions grounded strictly in retrieved graph paths, entities, and redacted evidence.
         </p>

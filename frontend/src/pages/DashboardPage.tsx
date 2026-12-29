@@ -93,7 +93,7 @@ export function DashboardPage({
           <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest mb-2">
             Live Security Telemetry
           </div>
-          <h1 className="font-display text-4xl font-bold">Security Dashboard</h1>
+          <h1 className="font-display text-4xl font-bold bg-gradient-to-r from-red-400 via-orange-300 to-emerald-400 bg-clip-text text-transparent">Security Dashboard</h1>
         </div>
         <button
           onClick={loadData}

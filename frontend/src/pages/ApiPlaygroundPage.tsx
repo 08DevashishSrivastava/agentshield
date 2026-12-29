@@ -158,7 +158,7 @@ export function ApiPlaygroundPage() {
         <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest mb-2">
           Live OpenAPI Console
         </div>
-        <h1 className="font-display text-4xl font-bold mb-2">API Playground</h1>
+        <h1 className="font-display text-4xl font-bold mb-2 bg-gradient-to-r from-amber-300 via-orange-400 to-yellow-300 bg-clip-text text-transparent">API Playground</h1>
         <p className="text-slate-400 text-sm">
           Execute every FastAPI endpoint directly against <code className="text-cyan-300 font-mono">{API_BASE_URL}</code>.
         </p>
