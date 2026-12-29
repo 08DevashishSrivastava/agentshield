@@ -9,6 +9,7 @@
 *An enterprise-grade, modular GraphRAG backend built directly on top of the existing **AgentShield** TypeScript security scanner — turning raw config vulnerabilities into connected attack paths, correlated risks, and evidence-grounded answers.*
 
 <p>
+  <a href="https://agentshield-4d9x.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo on Vercel" /></a>
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12" />
   <img src="https://img.shields.io/badge/FastAPI-0.115+-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Neo4j-5.26-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j 5.26" />
@@ -19,7 +20,9 @@
   <img src="https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge" alt="MIT License" />
 </p>
 
-**[Quick Start](#-quick-start-windows-powershell)** · **[Architecture](#-3d-architecture-pipeline)** · **[Project Tree](#-project-structure)** · **[Modules](#-module-by-module-breakdown)** · **[API Reference](#-rest-api-reference)** · **[Benchmark](#-retrieval-benchmark-results)** · **[Docs](documentation/RUN.md)**
+**[🌐 Live Demo](https://agentshield-4d9x.vercel.app/)** · **[Quick Start](#-quick-start-windows-powershell)** · **[Architecture](#-3d-architecture-pipeline)** · **[Project Tree](#-project-structure)** · **[Modules](#-module-by-module-breakdown)** · **[API Reference](#-rest-api-reference)** · **[Benchmark](#-retrieval-benchmark-results)** · **[Docs](documentation/RUN.md)**
+
+> 🚀 **Try the live 3D animated frontend:** [AgentShield GraphRAG — Security, Connected.](https://agentshield-4d9x.vercel.app/)
 
 </div>
 
